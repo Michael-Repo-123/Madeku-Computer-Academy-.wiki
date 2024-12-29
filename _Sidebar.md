@@ -28,9 +28,17 @@ Topics include creating tables, queries, forms, and reports.
 
 4. Microsoft Publisher:
 
+5. Microsoft PowerPoint:
+
+Focuses on creating engaging presentations.
+
+Topics include slide design, animations, transitions, and multimedia integration.
+
+Covers how to deliver presentations effectively and customize templates for professional use.
 Specializes in creating professional layouts and publications.
 
 Topics include designing brochures, flyers, and business cards.
+
 Teaching Methods
 
 Online Classes:
@@ -54,7 +62,7 @@ How to Connect with Madeku Computer Academy
 1. Visit the Academy:
 
 Locate their physical address for enrollment and inquiries.
-
+Juba,  Wau, Kuajok, Tharkueng, Kuac South 
 
 
 2. Contact Them Online:
@@ -64,5 +72,5 @@ Reach out through their website, email, or social media platforms.
 
 
 3. Phone/WhatsApp Communication:
-
++211921333425
 Get the contact number for direct communication about course schedules and fees.
